@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Data & outputs (keep structure via .gitkeep)
+data/calibration/raw/*
+!data/calibration/raw/.gitkeep
+data/object/raw/*
+!data/object/raw/.gitkeep
+data/object/undistorted/*
+!data/object/undistorted/.gitkeep
+data/object/labels/*
+!data/object/labels/.gitkeep
+data/object/splits/*
+!data/object/splits/.gitkeep
+!data/object/splits/*.json
+data/object/labels_raw/*
+!data/object/labels_raw/_annotations.coco.json
+outputs/**/*
+!outputs/**/.gitkeep
+!outputs/logs/test_metrics.json
+!outputs/logs/training_history.json
+!outputs/logs/*.png
+!outputs/calibration/calibration_results.json
+
+# Models & logs
+*.pth
+*.pt
+*.onnx
+wandb/
+runs/
+*.log
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Ignore JSON by default; allow project metadata below
+*.json
+!data/object/labels_raw/_annotations.coco.json
+!data/object/splits/*.json
+!outputs/logs/test_metrics.json
+!outputs/logs/training_history.json
+!outputs/calibration/calibration_results.json

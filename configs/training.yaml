@@ -1,0 +1,44 @@
+# Segmentation training configuration — DeepLabV3+ (ResNet-50)
+model:
+  architecture: deeplabv3_resnet50
+  num_classes: 2          # background + target object
+  pretrained: true
+
+data:
+  images_dir: data/object/undistorted
+  masks_dir: data/object/labels
+  splits_dir: data/object/splits
+  split_ratios: [0.70, 0.20, 0.10]   # train / val / test
+  image_size: [256, 256]
+  num_workers: 0
+
+training:
+  epochs: 5
+  batch_size: 2
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  scheduler: cosine
+  early_stopping_patience: 5
+  seed: 42
+
+augmentation:
+  horizontal_flip: 0.5
+  vertical_flip: 0.0
+  rotate_limit: 15
+  brightness_limit: 0.2
+  contrast_limit: 0.2
+  gaussian_blur: 0.1
+
+paths:
+  output_dir: outputs/models
+  logs_dir: outputs/logs
+
+inference:
+  confidence_threshold: 0.5
+  calibration_file: outputs/calibration/camera_params.npz
+
+measurement:
+  reference_object: credit_card
+  reference_width_mm: 85.60
+  reference_height_mm: 53.98
+  reference_class_id: 1   # label id for reference in dual-label setup; use separate mask channel if needed

@@ -1,0 +1,20 @@
+# Camera calibration configuration
+# 7x9 square checkerboard => 6x8 inner corners, 20 mm square size
+checkerboard:
+  inner_corners: [6, 8]   # columns x rows of inner corners (7x9 squares)
+  square_size_mm: 20.0    # physical size of one square edge
+
+paths:
+  raw_images: data/calibration/raw
+  output_dir: outputs/calibration
+
+calibration:
+  min_images: 20
+  subpix_criteria_max_iter: 30
+  subpix_criteria_epsilon: 0.001
+  subpix_window_size: 11
+
+capture:
+  camera_index: 0
+  resolution: [1280, 720]
+  delay_seconds: 1.0

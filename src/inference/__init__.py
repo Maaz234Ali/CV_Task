@@ -1,0 +1,5 @@
+"""Inference pipeline."""
+
+from .run_inference import run_inference
+
+__all__ = ["run_inference"]
