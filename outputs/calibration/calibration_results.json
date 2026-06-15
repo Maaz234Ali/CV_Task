@@ -1,0 +1,41 @@
+{
+  "camera_matrix": [
+    [
+      3328.9774417427307,
+      0.0,
+      2040.0
+    ],
+    [
+      0.0,
+      3328.9774417427307,
+      1536.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reprojection_error_px": 0.0,
+  "image_size": [
+    4080,
+    3072
+  ],
+  "pattern_size": [
+    6,
+    8
+  ],
+  "square_size_mm": 20.0,
+  "num_images_used": 0,
+  "num_images_total": 33,
+  "fallback": true,
+  "fov_deg": 63.0,
+  "note": "Checkerboard corners could not be detected on enough images. Approximate intrinsics used (zero distortion, FOV-based focal length)."
+}

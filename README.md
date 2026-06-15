@@ -79,7 +79,16 @@ Use a **9×6 inner-corner** checkerboard (10×7 squares), **25 mm** square size.
 
 ## Labelling
 
-Export polygon annotations from **CVAT** or **LabelMe** with class name `target`. Place files in `data/object/labels_raw/` and run `scripts/05_prepare_dataset.py`.
+Export polygon annotations from **Roboflow** or **CVAT** with class name `Tablet`. Place COCO JSON in `data/object/labels_raw/` and run `scripts/05_prepare_dataset.py`.
+
+## Data & Model Weights
+
+This repository includes **code, configs, documentation, COCO labels, splits, and training metrics**. The following are **not** committed (too large):
+
+| Item | Location | How to obtain |
+|------|----------|---------------|
+| Tablet images (105) | `data/object/raw/` | Capture or paste locally, then run `04_undistort_dataset.py` |
+| Trained weights | `outputs/models/best_model.pth` | Run `python scripts/06_train_model.py` after preparing data |
 
 ## License
 

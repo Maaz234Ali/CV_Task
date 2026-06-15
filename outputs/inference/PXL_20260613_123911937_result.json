@@ -1,0 +1,10 @@
+{
+  "image": "data\\object\\undistorted\\PXL_20260613_123911937.jpg",
+  "undistorted_size": [
+    3072,
+    4080
+  ],
+  "mask_pixels": 6479712,
+  "output_image": "outputs\\inference\\PXL_20260613_123911937_result.jpg",
+  "output_mask": "outputs\\inference\\PXL_20260613_123911937_mask.png"
+}
